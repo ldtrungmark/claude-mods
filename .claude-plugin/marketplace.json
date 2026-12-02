@@ -1,0 +1,51 @@
+{
+  "name": "claude-mods",
+  "owner": {
+    "name": "ldtrungmark"
+  },
+  "description": "Claude Code mods: cache-warm, usage-card, brain-dump, reflect, chat-inventory, screen-share, handoff",
+  "plugins": [
+    {
+      "name": "brain-dump",
+      "source": "./brain-dump",
+      "description": "Offers to shape a long, loose prompt into a four-part brief (the job, the why, the guardrails, done means), asking up to three questions about real gaps first",
+      "version": "0.3.1"
+    },
+    {
+      "name": "cache-warm",
+      "source": "./cache-warm",
+      "description": "Prompt-cache countdown card above the prompt, with a Keep warm button",
+      "version": "0.1.0"
+    },
+    {
+      "name": "chat-inventory",
+      "source": "./chat-inventory",
+      "description": "A side pane, In this chat, that lists the to-do list, connectors, context files and skills this chat used",
+      "version": "0.3.0"
+    },
+    {
+      "name": "handoff",
+      "source": "./handoff",
+      "description": "At 400k tokens, offers Refresh: writes a handoff of the whole chat, shows the steps with progress bars, then copies it or starts a new chat with it. Logs every run to ~/.claude/handoffs/handoff.log and saves a draft first",
+      "version": "0.2.0"
+    },
+    {
+      "name": "reflect",
+      "source": "./reflect",
+      "description": "When you correct Claude, offers to save the fix as a lasting rule in CLAUDE.md or in a rules folder you choose",
+      "version": "0.2.0"
+    },
+    {
+      "name": "screen-share",
+      "source": "./screen-share",
+      "description": "/screen-share draws emails, phone numbers, money amounts and names as shaded bars on screen for recording, while Claude still reads the real data",
+      "version": "0.3.0"
+    },
+    {
+      "name": "usage-card",
+      "source": "./usage-card",
+      "description": "Context, 5h and 7d usage as thin colored bars above the prompt, with reset countdown",
+      "version": "0.1.0"
+    }
+  ]
+}

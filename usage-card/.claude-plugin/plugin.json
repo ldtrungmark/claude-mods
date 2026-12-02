@@ -1,0 +1,1 @@
+{ "name": "usage-card", "version": "0.1.0", "description": "Context, 5h and 7d usage as colored bars above the prompt, with reset countdown.", "types": "./types/index.d.ts" }

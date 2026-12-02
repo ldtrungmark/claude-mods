@@ -1,0 +1,1 @@
+{ "name": "cache-warm", "version": "0.1.0", "description": "Prompt-cache countdown card above the prompt, with a Keep warm button", "types": "./types/index.d.ts" }

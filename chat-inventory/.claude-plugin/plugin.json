@@ -1,0 +1,6 @@
+{
+  "name": "chat-inventory",
+  "version": "0.3.0",
+  "description": "A side pane, In this chat, that lists the to-do list, connectors, context files and skills this chat used",
+  "types": "./types/index.d.ts"
+}

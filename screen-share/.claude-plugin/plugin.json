@@ -1,0 +1,6 @@
+{
+  "name": "screen-share",
+  "version": "0.3.0",
+  "description": "/screen-share draws emails, phone numbers, money amounts and names as shaded bars on screen for recording, while Claude still reads the real data",
+  "types": "./types/index.d.ts"
+}
